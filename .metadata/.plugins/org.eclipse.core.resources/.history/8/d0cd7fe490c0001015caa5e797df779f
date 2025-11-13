@@ -1,0 +1,5 @@
+package myapiTests;
+
+public class GetUserTest {
+
+}
